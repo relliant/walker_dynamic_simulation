@@ -1,0 +1,18 @@
+# Responses-compatible provider selected by the user. Secrets, endpoint, and
+# exact model are read from exported environment variables at client creation.
+provider: responses
+base_url_env: BASE_URL
+api_key_env: API_KEY
+model_env: API_MODEL
+# Optional exported request parameters. They are omitted entirely when unset;
+# unsupported providers surface their response without a downgrade/retry.
+reasoning_effort_env: API_REASONING_EFFORT
+reasoning_summary_env: API_REASONING_SUMMARY
+# BASE_URL is an API base (commonly ending in /v1). The factory appends
+# /responses unless the URL already ends there. Add responses_path only for a
+# provider with a nonstandard explicit suffix.
+stream: true
+media_scope: [robot_rgb]
+# No project-imposed token, text, media, tool-round or request-time budgets.
+# Explicit cancellation remains available; provider failures are surfaced without
+# automatic network retries. Provider-native limits are not overridden.

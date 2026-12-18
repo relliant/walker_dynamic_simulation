@@ -1,0 +1,10 @@
+source_task_id: IThorKitchenOpenFridge_scene13
+instruction: Open the refrigerator.
+physics:
+  dt_s: 0.001
+  substeps_per_control_tick: 20
+  control_dt_s: 0.02
+required_assets:
+  scene_mjcf: assets/locomanilab/scene13/scenes/ithor/FloorPlan13_physics.xml
+plugin_config:
+  native_asset_root: assets/locomanilab/scene13
